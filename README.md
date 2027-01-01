@@ -24,7 +24,7 @@ X allows guests exactly one GraphQL operation: single-tweet lookup (`TweetResult
 Requires **Node 18.17+** (Node 22.15+ additionally enables zstd responses). No API key or account setup — there's nothing to sign up for.
 
 ```sh
-git clone https://github.com/sparkyfen/twitter-guest-mcp.git
+git clone https://github.com/sparky-house/twitter-guest-mcp.git
 cd twitter-guest-mcp
 npm ci
 npm run build
